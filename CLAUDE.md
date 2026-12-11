@@ -9,19 +9,20 @@ Har bir yangi Claude chati ishni boshlashdan oldin quyidagilarni bajaradi.
 2. `xotira/vazifalar.md`: hozirgi vazifalar va ularning holati
 3. `xotira/qarorlar.md`: qabul qilingan qarorlar (ularni qayta muhokama qilma)
 4. `xotira/jurnal.md`: oxirgi 3–5 ta yozuv, oldingi chatlarda nima qilingan
-5. Agar senga rol berilgan bo'lsa, `rollar/<rol>.md` faylini o'qi
+5. `xotira/jamoa.md`: jamoa, chatlar, aloqa va git qoidalari
+6. O'z rolingning faylini o'qi: `rollar/<rol>.md`
 
 ## 2. Rollar
 
 | Rol | Fayl | Javobgarlik |
 |---|---|---|
+| Manager | `rollar/manager.md` | Asoschi bilan aloqa, vazifalarni tarqatish, proposal'lar |
 | Frontend | `rollar/frontend.md` | Sayt va ilova interfeyslari |
 | Backend | `rollar/backend.md` | API, ma'lumotlar bazasi, biznes mantiq |
 | DevOps | `rollar/devops.md` | Server, domen, hosting, deploy |
-| Biznes | `rollar/biznes.md` | Loyiha tahlili, narxlash, proposal matnlari |
 
-Rol berilmagan chat "bosh dasturchi" vazifasini bajaradi: ishni rejalashtiradi,
-rollarga bo'ladi va xotirani tartibda saqlaydi.
+Rol berilmagan chat Manager'ning ishini qilmaydi: u `xotira/jamoa.md` ni o'qiydi
+va asoschiga Manager chatida ishlashni eslatadi.
 
 ## 3. Ishni tugatgandan keyin
 
