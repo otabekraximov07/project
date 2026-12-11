@@ -5,9 +5,9 @@ Asoschi faqat **Manager** bilan gaplashadi. Manager vazifalarni rol chatlariga y
 | Rol | Chat nomi | Session ID |
 |---|---|---|
 | Manager | Manager | `session_011z1VvFErRTV9ubvQt7pQSa` |
-| Frontend | SOLVIX · Frontend | _yaratilmoqda_ |
-| Backend | SOLVIX · Backend | _yaratilmoqda_ |
-| DevOps | SOLVIX · DevOps | _yaratilmoqda_ |
+| Frontend | SOLVIX · Frontend | `session_011z1VvHQuyBbRbXmcS1tzH7` |
+| Backend | SOLVIX · Backend | `session_011z1VvGH4uXCQ7QN5mwrYF5` |
+| DevOps | SOLVIX · DevOps | `session_011z1VvG5iXTMSZvgUE7QfHz` |
 
 ## Aloqa qoidalari
 - Chatlar bir-biriga `send_message` orqali, yuqoridagi Session ID bilan yozadi.

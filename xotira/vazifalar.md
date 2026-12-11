@@ -4,6 +4,7 @@ Holatlar: `[ ]` kutmoqda · `[~]` jarayonda · `[x]` tayyor · `[!]` asoschi jav
 
 ## Hozir
 - [x] Xotira tizimi va rollarni yaratish
+- [x] Manager, Frontend, Backend va DevOps chatlari ochildi va ulandi
 - [!] Asoschi kompaniyani 0 dan qurish rejasini aytib beradi
 - [x] Kompaniya nomi: SOLVIX
 - [!] Asoschi GitHub'da `SOLVIX` repozitoriyini yaratadi, keyin hamma ish o'sha yerga ko'chiriladi

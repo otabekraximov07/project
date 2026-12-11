@@ -14,3 +14,8 @@ Kompaniya nomi SOLVIX deb belgilandi. `SOLVIX` repozitoriyini avtomatik yaratib 
 ## 2026-12-11 · bosh dasturchi
 Imron Med SOLVIX loyihasi emas: u SOLVIX'dan olib tashlandi va `project` repozitoriyida
 (`ccr-37d8e1b2-91tz8o` branchi) qoladi. `project` repozitoriyini o'chirish kerak emas.
+
+## 2026-12-11 · manager
+Ish qaytadan tashkil qilindi: bu chat **Manager** deb nomlandi. Frontend, Backend va DevOps
+chatlari ochildi va `xotira/jamoa.md` orqali bir-biriga ulandi. Biznes vazifalari Manager'da.
+**Keyingi qadam:** asoschi birinchi vazifani beradi, Manager uni rollarga ketma-ket tarqatadi.
