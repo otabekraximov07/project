@@ -1,6 +1,6 @@
-# Kompaniya bosh fayli (har bir chat shu yerdan boshlaydi)
+# SOLVIX: bosh fayl (har bir chat shu yerdan boshlaydi)
 
-Bu repozitoriy kompaniyamizning "miyasi": kod, hujjatlar va xotira shu yerda.
+Bu repozitoriy SOLVIX kompaniyasining "miyasi": kod, hujjatlar va xotira shu yerda.
 Har bir yangi Claude chati ishni boshlashdan oldin quyidagilarni bajaradi.
 
 ## 1. Ishni boshlashdan oldin o'qi

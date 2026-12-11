@@ -5,7 +5,9 @@ Holatlar: `[ ]` kutmoqda · `[~]` jarayonda · `[x]` tayyor · `[!]` asoschi jav
 ## Hozir
 - [x] Xotira tizimi va rollarni yaratish
 - [!] Asoschi kompaniyani 0 dan qurish rejasini aytib beradi
-- [!] Kompaniya nomi, yo'nalishi va xizmatlarini belgilash
+- [x] Kompaniya nomi: SOLVIX
+- [!] Asoschi GitHub'da `SOLVIX` repozitoriyini yaratadi, keyin hamma ish o'sha yerga ko'chiriladi
+- [!] Kompaniya yo'nalishi va xizmatlarini belgilash
 
 ## Keyingi
 - [ ] Kompaniyaning o'z sayti (portfolio + aloqa)

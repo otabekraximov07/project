@@ -1,8 +1,8 @@
-# Kompaniya
+# SOLVIX
 
 > Asoschi kompaniyani qanday qurishni aytib berganida to'ldiriladi.
 
-- **Nomi:** _hali belgilanmagan_
+- **Nomi:** SOLVIX
 - **Yo'nalish:** _hali belgilanmagan_ (hozircha: mijozlar uchun veb-sayt, ilova va dizayn)
 - **Mijozlar qayerdan:** Upwork, LinkedIn, tanishlar va to'g'ridan-to'g'ri murojaatlar
 - **Tashkil etilgan:** 2026-12-11
