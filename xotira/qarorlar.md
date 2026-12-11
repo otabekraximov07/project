@@ -10,3 +10,4 @@ Har bir qaror: sana, qaror, sababi. Eski qarorni bekor qilsang, uni o'chirma, "b
 - **2026-12-11.** Mijoz loyihalari `loyihalar/` papkasida turadi.
 - **2026-12-11.** Kompaniya nomi: **SOLVIX**. Hamma ish yangi `SOLVIX` repozitoriyida saqlanadi.
   Xotira `project` repozitoriyining `main` branchiga ko'chirilmaydi.
+- **2026-12-11.** Imron Med SOLVIX'ga kirmaydi. U alohida, `project` repozitoriyida saqlanadi.
